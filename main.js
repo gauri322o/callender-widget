@@ -11,6 +11,7 @@ function createWindow() {
     frame: false,
     transparent: true,
     backgroundColor: "#00000000",
+    skipTaskbar: true,
     webPreferences: {
       contextIsolation: true
     }
